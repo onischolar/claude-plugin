@@ -20,7 +20,7 @@
     "pdf",
     "academic-writing"
   ],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/onischolar/claude-plugin",
   "supportUrl": "https://github.com/onischolar/onischolar/issues",
   "privacyPolicyUrl": "https://onischolar.com/privacy",

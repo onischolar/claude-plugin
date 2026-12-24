@@ -1,6 +1,6 @@
 # OniScholar
 
-![OniScholar logo](logo.png)
+![OniScholar logo](.claude-plugin/icon.png)
 
 **Reference management, rebuilt for AI agents.**
 
