@@ -1,0 +1,28 @@
+{
+  "name": "onischolar",
+  "displayName": "OniScholar",
+  "version": "1.0.0",
+  "description": "A research library re-architected for AI, kept as one clearly structured folder on your computer. Search and import papers, read PDFs with page numbers, write notes and tags, build bibliographies in any CSL style, and typeset manuscripts to PDF. Requires OniScholar Desktop on macOS or Windows.",
+  "author": {
+    "name": "OniScholar",
+    "email": "support@onischolar.com",
+    "url": "https://onischolar.com"
+  },
+  "homepage": "https://onischolar.com/desktop",
+  "repository": "https://github.com/onischolar/claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "reference-manager",
+    "citations",
+    "bibliography",
+    "literature-review",
+    "pdf",
+    "academic-writing"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://github.com/onischolar/claude-plugin",
+  "supportUrl": "https://github.com/onischolar/onischolar/issues",
+  "privacyPolicyUrl": "https://onischolar.com/privacy",
+  "termsOfServiceUrl": "https://onischolar.com/terms"
+}

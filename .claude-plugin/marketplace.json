@@ -1,0 +1,17 @@
+{
+  "name": "onischolar",
+  "owner": {
+    "name": "OniScholar",
+    "email": "support@onischolar.com"
+  },
+  "metadata": {
+    "description": "The OniScholar plugin for Claude."
+  },
+  "plugins": [
+    {
+      "name": "onischolar",
+      "source": "./",
+      "description": "Search, read, annotate and cite papers in a local OniScholar library, and typeset manuscripts to PDF."
+    }
+  ]
+}
